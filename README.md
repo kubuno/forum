@@ -79,6 +79,8 @@ bash ../_tools/deploy_local.sh forum             # backend + frontend
 bash ../_tools/deploy_local.sh forum --frontend  # frontend only (fastest)
 ```
 
+**Visual Studio.** Open `Kubuno.Forum.slnx` in Visual Studio Community: it lists the Rust server (`server/Kubuno.Forum.Server.rsproj`, built through the Kubuno Rust SDK) and the web frontend (`web/Kubuno.Forum.Web.esproj`), the server building after the web bundle. The Kubuno Visual Studio extension (repository `vskubuno`) provides the Rust project support. The command-line workflow above works unchanged.
+
 ## 📦 Tech stack
 
 Rust 2021 · Axum 0.7 · Tokio · SQLx 0.8 (PostgreSQL 16, schema `forum`, full-text search) - React 19 · TypeScript · Vite · Tailwind CSS v4 · Zustand · React Query, on the shared `@kubuno/sdk`, `@ui` and `@kubuno/drive` surfaces.
