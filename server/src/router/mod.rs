@@ -154,6 +154,8 @@ pub fn build(state: AppState) -> Router {
         // limiter sits innermost, closest to the handlers (SEC-09). Execution order
         // is therefore: require_auth → enforce_ban → rate_limit_writes → handler.
         .layer(middleware::from_fn_with_state(state.clone(), rate_limit_writes))
+        // Demo mode: seed sample topics on first access (no-op otherwise).
+        .layer(middleware::from_fn_with_state(state.clone(), crate::services::demo::demo_seed))
         .layer(middleware::from_fn(enforce_ban))
         .layer(middleware::from_fn_with_state(state.clone(), require_auth))
         .with_state(state.clone());

@@ -4,6 +4,7 @@ pub mod ban_registry;
 pub mod bookmark_service;
 pub mod category_service;
 pub mod censor_service;
+pub mod demo;
 pub mod directory;
 pub mod draft_service;
 pub mod engagement_service;

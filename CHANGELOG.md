@@ -9,6 +9,9 @@ number at release time, and CI publishes that section as the GitHub Release note
 
 ## [Unreleased]
 
+### Added
+- **Demo mode** (`KUBUNO_DEMO_MODE=1`, set by the core on a public demo). When the forum has no topic yet, three fictional topics with replies are created on the first visit (`example.com` data only).
+
 ## [0.1.10] - 2026-12-10
 
 ### Changed
